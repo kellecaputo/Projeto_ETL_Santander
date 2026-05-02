@@ -1,0 +1,30 @@
+[
+    {
+        "UserID": 1,
+        "Nome": "Pyterson",
+        "Saldo": 150.5,
+        "Limite": 1000.0,
+        "Mensagem_Marketing": "Pyterson, pequenos passos constroem grandes fortunas. Comece a investir hoje mesmo!"
+    },
+    {
+        "UserID": 2,
+        "Nome": "Pip",
+        "Saldo": -50.0,
+        "Limite": 500.0,
+        "Mensagem_Marketing": "Pip, sabemos que imprevistos acontecem. Conheça nossas opções de crédito com taxas reduzidas!"
+    },
+    {
+        "UserID": 3,
+        "Nome": "Pep",
+        "Saldo": 5000.0,
+        "Limite": 10000.0,
+        "Mensagem_Marketing": "Pep, seu dinheiro não pode ficar parado! Descubra nossos fundos de investimento exclusivos."
+    },
+    {
+        "UserID": 4,
+        "Nome": "Luna",
+        "Saldo": 0.0,
+        "Limite": 200.0,
+        "Mensagem_Marketing": "Luna, pequenos passos constroem grandes fortunas. Comece a investir hoje mesmo!"
+    }
+]
